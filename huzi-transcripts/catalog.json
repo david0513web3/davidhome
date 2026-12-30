@@ -1785,6 +1785,45 @@
     },
     {
       "schema_version": 1,
+      "session_id": "2026-12-27-internal-meeting-9effd25d1366",
+      "date": "2026-12-27",
+      "timezone": "Asia/Shanghai",
+      "kind": "internal-meeting",
+      "title": "胡子哥周日内部会议",
+      "source_session": "胡子哥周日_2026-12-27_19-12-54",
+      "source_type": "sunday_getnote_recovery",
+      "scope": "full_available_transcript",
+      "coverage_notice": "保留该场既有原始转写全文，已有校对稿单独保存；录制范围以来源场次开始时间和录音长度为准，开录前或未录到的内容未补写。Get录音补救，时间范围19:12:54至21:24:20；20:40起片段是其子集，不重复备份。",
+      "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+      "completeness_check": {
+        "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+        "source_evidence": [
+          {
+            "source_file": "Get笔记原始转写.txt",
+            "source_sha256": "1c32127ab601b99c2cf403771fc79cf2ee23f6cfa3de7f416001e77320644872",
+            "recorded_session": "胡子哥周日_2026-12-27_19-12-54",
+            "audio_duration_seconds": 7886.6,
+            "subtitle_last_seconds": null
+          }
+        ]
+      },
+      "files": {
+        "original.txt": {
+          "sha256": "1c32127ab601b99c2cf403771fc79cf2ee23f6cfa3de7f416001e77320644872",
+          "bytes": 106456,
+          "characters": 38527,
+          "path": "huzi-transcripts/sessions/2026-12-27-internal-meeting-9effd25d1366/6d2fb4c8bb68e664fd3a94da1e9af9a696795f8676d0fe2bd0b293c58ea20e61/original.txt"
+        }
+      },
+      "version": "6d2fb4c8bb68e664fd3a94da1e9af9a696795f8676d0fe2bd0b293c58ea20e61",
+      "preferred_file": "original.txt",
+      "metadata_path": "huzi-transcripts/sessions/2026-12-27-internal-meeting-9effd25d1366/6d2fb4c8bb68e664fd3a94da1e9af9a696795f8676d0fe2bd0b293c58ea20e61/metadata.json",
+      "versions": [
+        "6d2fb4c8bb68e664fd3a94da1e9af9a696795f8676d0fe2bd0b293c58ea20e61"
+      ]
+    },
+    {
+      "schema_version": 1,
       "session_id": "2026-12-29-douyin-078adba6626a",
       "date": "2026-12-29",
       "timezone": "Asia/Shanghai",
