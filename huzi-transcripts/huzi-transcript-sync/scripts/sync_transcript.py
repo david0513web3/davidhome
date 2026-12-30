@@ -39,6 +39,33 @@ def fetch(cfg, commit, path):
     url = 'https://raw.githubusercontent.com/' + cfg['repository'] + '/' + commit + '/' + urllib.parse.quote(path, safe='/')
     return get(url, os.environ.get('GITHUB_TOKEN'))
 
+def advertised_commit(data, branch):
+    """Read the standard Git reference advertisement, without cloning the repo."""
+    offset = 0
+    wanted = ('refs/heads/' + branch).encode()
+    while offset < len(data):
+        length = int(data[offset:offset + 4], 16)
+        offset += 4
+        if length == 0:
+            continue
+        if length < 4 or offset + length - 4 > len(data):
+            raise ValueError('invalid_Git_reference_advertisement')
+        payload = data[offset:offset + length - 4].split(b'\0', 1)[0].strip()
+        offset += length - 4
+        fields = payload.split(b' ', 1)
+        if len(fields) == 2 and fields[1] == wanted and re.fullmatch(rb'[a-f0-9]{40}', fields[0]):
+            return fields[0].decode()
+    raise ValueError('branch_not_found_in_Git_reference_advertisement')
+
+def resolve_commit(cfg):
+    token = os.environ.get('GITHUB_TOKEN')
+    if not token:
+        # Public Git transport is not subject to the REST anonymous API quota.
+        refs = get('https://github.com/' + cfg['repository'] + '.git/info/refs?service=git-upload-pack')
+        return advertised_commit(refs, cfg['branch'])
+    endpoint = 'https://api.github.com/repos/' + cfg['repository'] + '/commits/' + urllib.parse.quote(cfg['branch'], safe='')
+    return json.loads(get(endpoint, token))['sha']
+
 def select(records, date=None, latest=False, kind=None, session=None):
     candidates = [x for x in records if (not kind or x['kind'] == kind) and (not session or x['session_id'] == session)]
     if date:
@@ -94,8 +121,7 @@ def main():
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', a.date):
             p.error('date must be YYYY-MM-DD')
         dt.date.fromisoformat(a.date)
-    endpoint = 'https://api.github.com/repos/' + cfg['repository'] + '/commits/' + urllib.parse.quote(cfg['branch'], safe='')
-    commit = json.loads(get(endpoint, os.environ.get('GITHUB_TOKEN')))['sha']
+    commit = resolve_commit(cfg)
     if not re.fullmatch(r'[a-f0-9]{40}', commit):
         raise ValueError('invalid_remote_commit')
     catalog = json.loads(fetch(cfg, commit, cfg['root'] + '/catalog.json'))
