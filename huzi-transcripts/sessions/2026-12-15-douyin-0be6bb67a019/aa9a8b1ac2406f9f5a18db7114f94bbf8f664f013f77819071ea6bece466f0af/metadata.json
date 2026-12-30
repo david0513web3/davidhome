@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-12-15-douyin-0be6bb67a019",
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "姜胡说_2026-12-15_19-01-59",
+  "source_type": "douyin_recording_asr",
+  "scope": "full_available_transcript",
+  "coverage_notice": "保留该场既有原始转写全文，已有校对稿单独保存；录制范围以来源场次开始时间和录音长度为准，开录前或未录到的内容未补写。",
+  "proofreading": "已有校对稿另存；历史自动转写未逐字全程听校。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "source_file": "姜胡说_2026-12-15_19-01-59.txt",
+        "source_sha256": "d3a77cb5ea05ba33b589dcf753c4fe8294dbf19c50c792c7bee53e4e00c6dafb",
+        "recorded_session": "姜胡说_2026-12-15_19-01-59",
+        "audio_duration_seconds": 8318.8,
+        "subtitle_last_seconds": 8317.3
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "d3a77cb5ea05ba33b589dcf753c4fe8294dbf19c50c792c7bee53e4e00c6dafb",
+      "bytes": 106241,
+      "characters": 38639,
+      "path": "huzi-transcripts/sessions/2026-12-15-douyin-0be6bb67a019/aa9a8b1ac2406f9f5a18db7114f94bbf8f664f013f77819071ea6bece466f0af/original.txt"
+    },
+    "corrected.txt": {
+      "sha256": "adce2f9db3cb51d065e7671efaa02e5ebb5c3a6cab22552b340b2b5ef6f694de",
+      "bytes": 117594,
+      "characters": 41732,
+      "path": "huzi-transcripts/sessions/2026-12-15-douyin-0be6bb67a019/aa9a8b1ac2406f9f5a18db7114f94bbf8f664f013f77819071ea6bece466f0af/corrected.txt"
+    }
+  },
+  "version": "aa9a8b1ac2406f9f5a18db7114f94bbf8f664f013f77819071ea6bece466f0af",
+  "preferred_file": "corrected.txt"
+}
