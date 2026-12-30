@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-07-05-internal-meeting-4e5b9ea01104",
+  "date": "2026-07-05",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-07-05_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-07-05 19:24:17；开录前内容未据此补写。已根据明确告别及后续内容切换，在原录音 02:19:17 前截取，未混入随后其他视频；保留原始文字和时间码。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1914765345118523800",
+        "title": "姜胡说直播连麦答疑：自媒体创业、职业转型、AI应用、教育创业问题解答",
+        "recorded_at": "2026-07-05 19:24:17",
+        "duration_seconds": 9397.512,
+        "source_sha256": "3c065fe840791d12bddd9bb2f3eed2eeb66f253737dc8824d4642c3a3544067a",
+        "selected_sha256": "dbded0d08b3aae0627e98f73f19f07ab95f681d2581569ee60294c4a65877605",
+        "selected_characters": 47425,
+        "range": "start to 02:19:17 (exclusive); following unrelated content excluded"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "dbded0d08b3aae0627e98f73f19f07ab95f681d2581569ee60294c4a65877605",
+      "bytes": 126986,
+      "characters": 47425,
+      "path": "huzi-transcripts/sessions/2026-07-05-internal-meeting-4e5b9ea01104/bfb5faaf05892340c85cdfbeaadd083a3d81edd5a4ebd6ec7f85564058349541/original.txt"
+    }
+  },
+  "version": "bfb5faaf05892340c85cdfbeaadd083a3d81edd5a4ebd6ec7f85564058349541",
+  "preferred_file": "original.txt"
+}

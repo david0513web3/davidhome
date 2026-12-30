@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-07-26-internal-meeting-6019ee71badb",
+  "date": "2026-07-26",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-07-26_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-07-26 19:21:46；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1916705385068373384",
+        "title": "姜胡说周日社群分享：创业成长积累与AI个人系统搭建",
+        "recorded_at": "2026-07-26 19:21:46",
+        "duration_seconds": 5995.116,
+        "source_sha256": "424e5b546192cb7adbcee77e9edc84c23138719d0db1c6346aafb48567ce2588",
+        "selected_sha256": "424e5b546192cb7adbcee77e9edc84c23138719d0db1c6346aafb48567ce2588",
+        "selected_characters": 29759,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "424e5b546192cb7adbcee77e9edc84c23138719d0db1c6346aafb48567ce2588",
+      "bytes": 83042,
+      "characters": 29759,
+      "path": "huzi-transcripts/sessions/2026-07-26-internal-meeting-6019ee71badb/19aa64b3f69d6ea4db6a1b832e99cfaf3b2a68842ea19ff207d4c512a087a486/original.txt"
+    }
+  },
+  "version": "19aa64b3f69d6ea4db6a1b832e99cfaf3b2a68842ea19ff207d4c512a087a486",
+  "preferred_file": "original.txt"
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-07-28-douyin-145ba54be238",
+  "date": "2026-07-28",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-07-28_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-07-28 19:03:11；开录前内容未据此补写。原转写最后时间码02:08:00含完整告别；录音元数据约02:21:41，余下是否静音未核实，未补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1916892734762028808",
+        "title": "姜胡说周二直播：AI知识库搭建思路与落地分享",
+        "recorded_at": "2026-07-28 19:03:11",
+        "duration_seconds": 8501.0,
+        "source_sha256": "3cdbb7341f9a08e4c046447961d8240f8e5ab3c4f2c89013992fc486aac21e9a",
+        "selected_sha256": "3cdbb7341f9a08e4c046447961d8240f8e5ab3c4f2c89013992fc486aac21e9a",
+        "selected_characters": 37796,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "3cdbb7341f9a08e4c046447961d8240f8e5ab3c4f2c89013992fc486aac21e9a",
+      "bytes": 106076,
+      "characters": 37796,
+      "path": "huzi-transcripts/sessions/2026-07-28-douyin-145ba54be238/506e2a97e147ffde803bea63f8d4db96244c5c720e5c5d7e15e4d056ca2850b4/original.txt"
+    }
+  },
+  "version": "506e2a97e147ffde803bea63f8d4db96244c5c720e5c5d7e15e4d056ca2850b4",
+  "preferred_file": "original.txt"
+}

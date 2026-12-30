@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-06-30-douyin-83bf8674dc7f",
+  "date": "2026-06-30",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-06-30_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-06-30 19:01:46；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1914293641745806808",
+        "title": "姜胡说周二直播AI知识库搭建直播分享：从基础扫盲到实操演示",
+        "recorded_at": "2026-06-30 19:01:46",
+        "duration_seconds": 7526.124,
+        "source_sha256": "16fcf7a4b3f6069c32d18a0ba32a2eb3721cfeba423d4503173e52314d0f0e32",
+        "selected_sha256": "16fcf7a4b3f6069c32d18a0ba32a2eb3721cfeba423d4503173e52314d0f0e32",
+        "selected_characters": 39304,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "16fcf7a4b3f6069c32d18a0ba32a2eb3721cfeba423d4503173e52314d0f0e32",
+      "bytes": 109025,
+      "characters": 39304,
+      "path": "huzi-transcripts/sessions/2026-06-30-douyin-83bf8674dc7f/00a5754984ab8c0353a38f46414f4344df6b6e1c078f93673cf553434bb5e9ec/original.txt"
+    }
+  },
+  "version": "00a5754984ab8c0353a38f46414f4344df6b6e1c078f93673cf553434bb5e9ec",
+  "preferred_file": "original.txt"
+}

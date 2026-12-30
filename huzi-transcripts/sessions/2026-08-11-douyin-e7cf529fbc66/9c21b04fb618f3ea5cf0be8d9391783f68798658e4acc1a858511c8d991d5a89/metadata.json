@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-08-11-douyin-e7cf529fbc66",
+  "date": "2026-08-11",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-08-11_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-08-11 18:59:20；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1918189267276942056",
+        "title": "胡子哥周二直播-个人事业成长地图分享：普通人的成事破圈与长期复利方法",
+        "recorded_at": "2026-08-11 18:59:20",
+        "duration_seconds": 5600.916,
+        "source_sha256": "3d63e621f342d239cd41bfc1bcaef3113a5b5ff94fbcb5f5f6e9909a0421bfda",
+        "selected_sha256": "3d63e621f342d239cd41bfc1bcaef3113a5b5ff94fbcb5f5f6e9909a0421bfda",
+        "selected_characters": 25066,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "3d63e621f342d239cd41bfc1bcaef3113a5b5ff94fbcb5f5f6e9909a0421bfda",
+      "bytes": 70948,
+      "characters": 25066,
+      "path": "huzi-transcripts/sessions/2026-08-11-douyin-e7cf529fbc66/9c21b04fb618f3ea5cf0be8d9391783f68798658e4acc1a858511c8d991d5a89/original.txt"
+    }
+  },
+  "version": "9c21b04fb618f3ea5cf0be8d9391783f68798658e4acc1a858511c8d991d5a89",
+  "preferred_file": "original.txt"
+}

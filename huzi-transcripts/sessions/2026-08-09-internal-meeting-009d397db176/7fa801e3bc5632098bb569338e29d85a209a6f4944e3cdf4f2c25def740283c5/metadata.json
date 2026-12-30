@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-08-09-internal-meeting-009d397db176",
+  "date": "2026-08-09",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-08-09_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-08-09 19:10:38；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1918004461276689952",
+        "title": "胡子哥直播答疑：自媒体、直播带货、能力复制与个人成长问题讨论",
+        "recorded_at": "2026-08-09 19:10:38",
+        "duration_seconds": 6925.104,
+        "source_sha256": "1ebb933f29ffc9f2f068fc74f87ff9dac94707ec732ac38a5d6656be084bf9bb",
+        "selected_sha256": "1ebb933f29ffc9f2f068fc74f87ff9dac94707ec732ac38a5d6656be084bf9bb",
+        "selected_characters": 40425,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "1ebb933f29ffc9f2f068fc74f87ff9dac94707ec732ac38a5d6656be084bf9bb",
+      "bytes": 109023,
+      "characters": 40425,
+      "path": "huzi-transcripts/sessions/2026-08-09-internal-meeting-009d397db176/7fa801e3bc5632098bb569338e29d85a209a6f4944e3cdf4f2c25def740283c5/original.txt"
+    }
+  },
+  "version": "7fa801e3bc5632098bb569338e29d85a209a6f4944e3cdf4f2c25def740283c5",
+  "preferred_file": "original.txt"
+}

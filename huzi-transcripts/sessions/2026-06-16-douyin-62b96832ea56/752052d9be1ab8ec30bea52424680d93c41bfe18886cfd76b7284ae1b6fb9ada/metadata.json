@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-06-16-douyin-62b96832ea56",
+  "date": "2026-06-16",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-06-16_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-06-16 19:33:58；开录前内容未据此补写。已根据明确告别及后续内容切换，在原录音 01:28:07 前截取，未混入随后其他视频；保留原始文字和时间码。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1912994530102932296",
+        "title": "普通人创业方向：AI+自媒体，分享可复制的赚钱商业模式",
+        "recorded_at": "2026-06-16 19:33:58",
+        "duration_seconds": 5293.44,
+        "source_sha256": "e4f7b222fd2e65d603c28124b96c85682bbddc58061aa506df9665e6218a8a6f",
+        "selected_sha256": "bb42434aef8e308d52d78a899831030159cd0215fe919494e01b9c2bea669052",
+        "selected_characters": 26846,
+        "range": "start to 01:28:07 (exclusive); following unrelated content excluded"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "bb42434aef8e308d52d78a899831030159cd0215fe919494e01b9c2bea669052",
+      "bytes": 72209,
+      "characters": 26846,
+      "path": "huzi-transcripts/sessions/2026-06-16-douyin-62b96832ea56/752052d9be1ab8ec30bea52424680d93c41bfe18886cfd76b7284ae1b6fb9ada/original.txt"
+    }
+  },
+  "version": "752052d9be1ab8ec30bea52424680d93c41bfe18886cfd76b7284ae1b6fb9ada",
+  "preferred_file": "original.txt"
+}

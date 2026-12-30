@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-06-09-douyin-5fcb7b06fc6f",
+  "date": "2026-06-09",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-06-09_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-06-09 19:43:38；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1912345179367015016",
+        "title": "正确的阅读与学习方法：先做事再学习，构建闭环",
+        "recorded_at": "2026-06-09 19:43:38",
+        "duration_seconds": 4786.236,
+        "source_sha256": "4fc0d579778ff57211332979b1238a9a12a23d91a296b1f42553f4babd6696e4",
+        "selected_sha256": "4fc0d579778ff57211332979b1238a9a12a23d91a296b1f42553f4babd6696e4",
+        "selected_characters": 24519,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "4fc0d579778ff57211332979b1238a9a12a23d91a296b1f42553f4babd6696e4",
+      "bytes": 66674,
+      "characters": 24519,
+      "path": "huzi-transcripts/sessions/2026-06-09-douyin-5fcb7b06fc6f/08e8bf7f3648e7bf4ce9a443317f8a6fa970f08c46f2b68cd17772f833915232/original.txt"
+    }
+  },
+  "version": "08e8bf7f3648e7bf4ce9a443317f8a6fa970f08c46f2b68cd17772f833915232",
+  "preferred_file": "original.txt"
+}
