@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-09-06-internal-meeting-238794d65b1d",
+  "date": "2026-09-06",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-09-06_internal-meeting_history",
+  "source_type": "getnote_consecutive_recordings",
+  "scope": "full_available_transcript",
+  "coverage_notice": "同场2份原始录音按时间顺序合为一份可用全文，各段原文保持不变、时码独立。录音元数据推算的段间空隙（秒）：[14.3]；这些采集空隙和首段开录前内容未补写，不声称无间断覆盖。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1920598423955840896",
+        "title": "9601姜胡说老伙计连麦答疑：创业方向、线下活动与个人定位分享",
+        "recorded_at": "2026-09-06 19:06:55",
+        "duration_seconds": 3837.708,
+        "source_sha256": "4e62ed36f8275fca8c59e8e66cfc131c344272acf92ff4873be8621fd214d370",
+        "selected_sha256": "4e62ed36f8275fca8c59e8e66cfc131c344272acf92ff4873be8621fd214d370",
+        "selected_characters": 25693,
+        "range": "entire available audio.original"
+      },
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1920602225001373568",
+        "title": "9602姜胡说周日连麦问答：瑜伽IP打造与AI创业落地咨询交流",
+        "recorded_at": "2026-09-06 20:11:07",
+        "duration_seconds": 3391.956,
+        "source_sha256": "e2d60a5be5af95bc422570e67dcc56cb2dc62ab952ea875c91834ea8fd949a3d",
+        "selected_sha256": "e2d60a5be5af95bc422570e67dcc56cb2dc62ab952ea875c91834ea8fd949a3d",
+        "selected_characters": 24814,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "2c30c108bfa92268036acdbe17aa061a99c7a3ef4f234bb421cc11ebc0bdce59",
+      "bytes": 133496,
+      "characters": 50597,
+      "path": "huzi-transcripts/sessions/2026-09-06-internal-meeting-238794d65b1d/8a8e55cff87eaca9a0984514d29fc7243159d42c95f026cae5d0f22b8dad0e52/original.txt"
+    }
+  },
+  "version": "8a8e55cff87eaca9a0984514d29fc7243159d42c95f026cae5d0f22b8dad0e52",
+  "preferred_file": "original.txt"
+}

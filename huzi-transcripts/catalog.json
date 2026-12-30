@@ -229,6 +229,60 @@
     },
     {
       "schema_version": 1,
+      "session_id": "2026-04-28-douyin-e955333e0927",
+      "date": "2026-04-28",
+      "timezone": "Asia/Shanghai",
+      "kind": "douyin",
+      "title": "胡子哥周二抖音直播",
+      "source_session": "胡子哥_2026-04-28_douyin_history",
+      "source_type": "getnote_consecutive_recordings",
+      "scope": "full_available_transcript",
+      "coverage_notice": "同场2份原始录音按时间顺序合为一份可用全文，各段原文保持不变、时码独立。录音元数据推算的段间空隙（秒）：[8.6]；这些采集空隙和首段开录前内容未补写，不声称无间断覆盖。",
+      "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+      "completeness_check": {
+        "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+        "source_evidence": [
+          {
+            "type": "getnote_audio_original",
+            "note_id": "1908446991887196752",
+            "title": "AI驱动的个人知识系统与工作流搭建分享",
+            "recorded_at": "2026-04-28 19:14:09",
+            "duration_seconds": 4882.392,
+            "source_sha256": "b34e73779da1df1312857d8a35e4e5129df34be75e64391fc86899dcb0786f09",
+            "selected_sha256": "b34e73779da1df1312857d8a35e4e5129df34be75e64391fc86899dcb0786f09",
+            "selected_characters": 25413,
+            "range": "entire available audio.original"
+          },
+          {
+            "type": "getnote_audio_original",
+            "note_id": "1908448948243980112",
+            "title": "AI时代普通人抓住红利的方法：行动起来动手实践",
+            "recorded_at": "2026-04-28 20:35:40",
+            "duration_seconds": 1834.416,
+            "source_sha256": "567235e216349437eb9e954ef1afb1b8d6108dd9c07cf93e605d93b38ebb3920",
+            "selected_sha256": "567235e216349437eb9e954ef1afb1b8d6108dd9c07cf93e605d93b38ebb3920",
+            "selected_characters": 8811,
+            "range": "entire available audio.original"
+          }
+        ]
+      },
+      "files": {
+        "original.txt": {
+          "sha256": "9538777c8fb63a5ac9d85d3175253071e6011c49ea75381b20ba20943740ad0c",
+          "bytes": 95610,
+          "characters": 34314,
+          "path": "huzi-transcripts/sessions/2026-04-28-douyin-e955333e0927/f9454541f8ee30b934c2303db22eacd77dac23470c8ea11fb9cee7af995bd760/original.txt"
+        }
+      },
+      "version": "f9454541f8ee30b934c2303db22eacd77dac23470c8ea11fb9cee7af995bd760",
+      "preferred_file": "original.txt",
+      "metadata_path": "huzi-transcripts/sessions/2026-04-28-douyin-e955333e0927/f9454541f8ee30b934c2303db22eacd77dac23470c8ea11fb9cee7af995bd760/metadata.json",
+      "versions": [
+        "f9454541f8ee30b934c2303db22eacd77dac23470c8ea11fb9cee7af995bd760"
+      ]
+    },
+    {
+      "schema_version": 1,
       "session_id": "2026-05-12-douyin-206be35fab2c",
       "date": "2026-05-12",
       "timezone": "Asia/Shanghai",
@@ -483,6 +537,60 @@
       "metadata_path": "huzi-transcripts/sessions/2026-06-16-douyin-62b96832ea56/752052d9be1ab8ec30bea52424680d93c41bfe18886cfd76b7284ae1b6fb9ada/metadata.json",
       "versions": [
         "752052d9be1ab8ec30bea52424680d93c41bfe18886cfd76b7284ae1b6fb9ada"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "session_id": "2026-06-21-internal-meeting-578e0b129702",
+      "date": "2026-06-21",
+      "timezone": "Asia/Shanghai",
+      "kind": "internal-meeting",
+      "title": "胡子哥周日内部会议",
+      "source_session": "胡子哥_2026-06-21_internal-meeting_history",
+      "source_type": "getnote_consecutive_recordings",
+      "scope": "full_available_transcript",
+      "coverage_notice": "同场2份原始录音按时间顺序合为一份可用全文，各段原文保持不变、时码独立。录音元数据推算的段间空隙（秒）：[10.5]；这些采集空隙和首段开录前内容未补写，不声称无间断覆盖。",
+      "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+      "completeness_check": {
+        "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+        "source_evidence": [
+          {
+            "type": "getnote_audio_original",
+            "note_id": "1913458624941050000",
+            "title": "连麦咨询干货：业务增长、AI应用与个人创业方向答疑",
+            "recorded_at": "2026-06-21 19:26:29",
+            "duration_seconds": 5926.5,
+            "source_sha256": "70d8e718e386b6661f81d32a151239feb6ab76cb7b195d2c6e3c53887307b6b8",
+            "selected_sha256": "70d8e718e386b6661f81d32a151239feb6ab76cb7b195d2c6e3c53887307b6b8",
+            "selected_characters": 44367,
+            "range": "entire available audio.original"
+          },
+          {
+            "type": "getnote_audio_original",
+            "note_id": "1913460784237430928",
+            "title": "素人自媒体创业者石头向胡子哥的成长回馈与产品思路交流",
+            "recorded_at": "2026-06-21 21:05:26",
+            "duration_seconds": 2081.556,
+            "source_sha256": "94c911ac58991c030b7d9ac5fd46a3e49ad2b726ad970fc5fe5e4ab0896580dc",
+            "selected_sha256": "94c911ac58991c030b7d9ac5fd46a3e49ad2b726ad970fc5fe5e4ab0896580dc",
+            "selected_characters": 16026,
+            "range": "entire available audio.original"
+          }
+        ]
+      },
+      "files": {
+        "original.txt": {
+          "sha256": "9979259b472d280fb2ac3e56c1806fdc45faf952a81d2805d7dbf132c9c967a3",
+          "bytes": 150997,
+          "characters": 60483,
+          "path": "huzi-transcripts/sessions/2026-06-21-internal-meeting-578e0b129702/776306fc10e101be4f5f7a89519c217e83316b859b3920c93c0b852470250bb1/original.txt"
+        }
+      },
+      "version": "776306fc10e101be4f5f7a89519c217e83316b859b3920c93c0b852470250bb1",
+      "preferred_file": "original.txt",
+      "metadata_path": "huzi-transcripts/sessions/2026-06-21-internal-meeting-578e0b129702/776306fc10e101be4f5f7a89519c217e83316b859b3920c93c0b852470250bb1/metadata.json",
+      "versions": [
+        "776306fc10e101be4f5f7a89519c217e83316b859b3920c93c0b852470250bb1"
       ]
     },
     {
@@ -960,6 +1068,136 @@
     },
     {
       "schema_version": 1,
+      "session_id": "2026-09-06-internal-meeting-238794d65b1d",
+      "date": "2026-09-06",
+      "timezone": "Asia/Shanghai",
+      "kind": "internal-meeting",
+      "title": "胡子哥周日内部会议",
+      "source_session": "胡子哥_2026-09-06_internal-meeting_history",
+      "source_type": "getnote_consecutive_recordings",
+      "scope": "full_available_transcript",
+      "coverage_notice": "同场2份原始录音按时间顺序合为一份可用全文，各段原文保持不变、时码独立。录音元数据推算的段间空隙（秒）：[14.3]；这些采集空隙和首段开录前内容未补写，不声称无间断覆盖。",
+      "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+      "completeness_check": {
+        "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+        "source_evidence": [
+          {
+            "type": "getnote_audio_original",
+            "note_id": "1920598423955840896",
+            "title": "9601姜胡说老伙计连麦答疑：创业方向、线下活动与个人定位分享",
+            "recorded_at": "2026-09-06 19:06:55",
+            "duration_seconds": 3837.708,
+            "source_sha256": "4e62ed36f8275fca8c59e8e66cfc131c344272acf92ff4873be8621fd214d370",
+            "selected_sha256": "4e62ed36f8275fca8c59e8e66cfc131c344272acf92ff4873be8621fd214d370",
+            "selected_characters": 25693,
+            "range": "entire available audio.original"
+          },
+          {
+            "type": "getnote_audio_original",
+            "note_id": "1920602225001373568",
+            "title": "9602姜胡说周日连麦问答：瑜伽IP打造与AI创业落地咨询交流",
+            "recorded_at": "2026-09-06 20:11:07",
+            "duration_seconds": 3391.956,
+            "source_sha256": "e2d60a5be5af95bc422570e67dcc56cb2dc62ab952ea875c91834ea8fd949a3d",
+            "selected_sha256": "e2d60a5be5af95bc422570e67dcc56cb2dc62ab952ea875c91834ea8fd949a3d",
+            "selected_characters": 24814,
+            "range": "entire available audio.original"
+          }
+        ]
+      },
+      "files": {
+        "original.txt": {
+          "sha256": "2c30c108bfa92268036acdbe17aa061a99c7a3ef4f234bb421cc11ebc0bdce59",
+          "bytes": 133496,
+          "characters": 50597,
+          "path": "huzi-transcripts/sessions/2026-09-06-internal-meeting-238794d65b1d/8a8e55cff87eaca9a0984514d29fc7243159d42c95f026cae5d0f22b8dad0e52/original.txt"
+        }
+      },
+      "version": "8a8e55cff87eaca9a0984514d29fc7243159d42c95f026cae5d0f22b8dad0e52",
+      "preferred_file": "original.txt",
+      "metadata_path": "huzi-transcripts/sessions/2026-09-06-internal-meeting-238794d65b1d/8a8e55cff87eaca9a0984514d29fc7243159d42c95f026cae5d0f22b8dad0e52/metadata.json",
+      "versions": [
+        "8a8e55cff87eaca9a0984514d29fc7243159d42c95f026cae5d0f22b8dad0e52"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "session_id": "2026-09-08-douyin-2bff9abf9365",
+      "date": "2026-09-08",
+      "timezone": "Asia/Shanghai",
+      "kind": "douyin",
+      "title": "胡子哥周二抖音直播",
+      "source_session": "胡子哥_2026-09-08_douyin_history",
+      "source_type": "local_asr_srt",
+      "scope": "full_available_transcript",
+      "coverage_notice": "完整保存现有高精度字幕原文（SRT内容，末时码01:22:50.040），包含字幕序号和时间码；不是整理摘要。原始音频覆盖边界未在本次重新听校。",
+      "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+      "completeness_check": {
+        "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+        "source_evidence": [
+          {
+            "source_file": "2026.09.08-胡子哥周二直播：自媒体方法论重构（高精度字幕原文）.srt",
+            "sha256": "1c3960ec42bdb947715b51eb66af886953341e780a3b14db54345fb793e96765",
+            "format": "srt"
+          }
+        ]
+      },
+      "files": {
+        "original.txt": {
+          "sha256": "1c3960ec42bdb947715b51eb66af886953341e780a3b14db54345fb793e96765",
+          "bytes": 161017,
+          "characters": 119697,
+          "path": "huzi-transcripts/sessions/2026-09-08-douyin-2bff9abf9365/c30b417eec06250877cbb51c311491f613157adaa4bc59b71a2a03be66657954/original.txt"
+        }
+      },
+      "version": "c30b417eec06250877cbb51c311491f613157adaa4bc59b71a2a03be66657954",
+      "preferred_file": "original.txt",
+      "metadata_path": "huzi-transcripts/sessions/2026-09-08-douyin-2bff9abf9365/c30b417eec06250877cbb51c311491f613157adaa4bc59b71a2a03be66657954/metadata.json",
+      "versions": [
+        "c30b417eec06250877cbb51c311491f613157adaa4bc59b71a2a03be66657954"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "session_id": "2026-09-22-douyin-196dde350b70",
+      "date": "2026-09-22",
+      "timezone": "Asia/Shanghai",
+      "kind": "douyin",
+      "title": "胡子哥周二抖音直播",
+      "source_session": "姜胡说_2026-09-22_19-04-27",
+      "source_type": "douyin_recording_asr",
+      "scope": "full_available_transcript",
+      "coverage_notice": "保留该场既有原始转写全文，已有校对稿单独保存；录制范围以来源场次开始时间和录音长度为准，开录前或未录到的内容未补写。",
+      "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+      "completeness_check": {
+        "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+        "source_evidence": [
+          {
+            "source_file": "姜胡说_2026-09-22_19-04-27.txt",
+            "source_sha256": "20cb37bc17590d1b8052aa3fe0274e4e3d97b095c5e597fd8163fd924688114e",
+            "recorded_session": "姜胡说_2026-09-22_19-04-27",
+            "audio_duration_seconds": 7142.4,
+            "subtitle_last_seconds": 7139.3
+          }
+        ]
+      },
+      "files": {
+        "original.txt": {
+          "sha256": "20cb37bc17590d1b8052aa3fe0274e4e3d97b095c5e597fd8163fd924688114e",
+          "bytes": 74115,
+          "characters": 27217,
+          "path": "huzi-transcripts/sessions/2026-09-22-douyin-196dde350b70/eb7dc461baa35a78e337eb4f6e670973d6767f8be7689a592788ede833fa5e71/original.txt"
+        }
+      },
+      "version": "eb7dc461baa35a78e337eb4f6e670973d6767f8be7689a592788ede833fa5e71",
+      "preferred_file": "original.txt",
+      "metadata_path": "huzi-transcripts/sessions/2026-09-22-douyin-196dde350b70/eb7dc461baa35a78e337eb4f6e670973d6767f8be7689a592788ede833fa5e71/metadata.json",
+      "versions": [
+        "eb7dc461baa35a78e337eb4f6e670973d6767f8be7689a592788ede833fa5e71"
+      ]
+    },
+    {
+      "schema_version": 1,
       "session_id": "2026-10-04-internal-meeting-a0a35b539d98",
       "date": "2026-10-04",
       "timezone": "Asia/Shanghai",
@@ -999,6 +1237,144 @@
       "metadata_path": "huzi-transcripts/sessions/2026-10-04-internal-meeting-a0a35b539d98/8692d5fd5b342c3afcd52b2886a878f4e94122b9c40f278b8a9a772c5a653ee0/metadata.json",
       "versions": [
         "8692d5fd5b342c3afcd52b2886a878f4e94122b9c40f278b8a9a772c5a653ee0"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "session_id": "2026-10-06-douyin-4e2b10101108",
+      "date": "2026-10-06",
+      "timezone": "Asia/Shanghai",
+      "kind": "douyin",
+      "title": "胡子哥周二抖音直播",
+      "source_session": "胡子哥_2026-10-06_douyin_history",
+      "source_type": "recording_and_getnote_aligned",
+      "scope": "full_available_transcript",
+      "coverage_notice": "开场录屏字幕与连续Get转写按同一句“我用ipad聊吧”对齐接续，保留原文字与各自时码。Get原文到明确告别，剔除01:57:03起的其他视频；9份旧录屏分段和重复校对副本未重复上传。",
+      "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+      "completeness_check": {
+        "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+        "source_evidence": [
+          {
+            "source_file": "姜胡说_2026-10-06_19-05-30.srt",
+            "sha256": "8a186a010d091a6d2c4c969dbf6b02ae5310bae354bbc7be008155a579da9d50",
+            "selected_end_exclusive": "00:15:30.230"
+          },
+          {
+            "type": "getnote_audio_original",
+            "note_id": "1923386016643831048",
+            "title": "姜胡说周二抖音直播：普通人的成长路径：普通人如何抓住变化中的机会",
+            "recorded_at": "2026-10-06 19:20:56",
+            "duration_seconds": 7032.096,
+            "source_sha256": "9e48fdab552e346d2d9ac6ab288ad42e37853c3b6721c0f316235ae46fda5a59",
+            "selected_sha256": "7e74cbf1dcd2039356b6f8be3b36b9609d722917f8bf8c1a542e89f465a6716b",
+            "selected_characters": 37808,
+            "range": "start to 01:57:03 (exclusive); following unrelated content excluded"
+          }
+        ]
+      },
+      "files": {
+        "original.txt": {
+          "sha256": "34054f05bd5ef6280ac91bb422ec0a01a6f4b7eaa22acd980dcc52ec49deaf1b",
+          "bytes": 131341,
+          "characters": 55966,
+          "path": "huzi-transcripts/sessions/2026-10-06-douyin-4e2b10101108/2d18bf71c44e57809216e60fe8befb9b4243aa757eeb0e36cc2e268a71424d94/original.txt"
+        }
+      },
+      "version": "2d18bf71c44e57809216e60fe8befb9b4243aa757eeb0e36cc2e268a71424d94",
+      "preferred_file": "original.txt",
+      "metadata_path": "huzi-transcripts/sessions/2026-10-06-douyin-4e2b10101108/2d18bf71c44e57809216e60fe8befb9b4243aa757eeb0e36cc2e268a71424d94/metadata.json",
+      "versions": [
+        "2d18bf71c44e57809216e60fe8befb9b4243aa757eeb0e36cc2e268a71424d94"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "session_id": "2026-10-13-douyin-fc9b371df01f",
+      "date": "2026-10-13",
+      "timezone": "Asia/Shanghai",
+      "kind": "douyin",
+      "title": "胡子哥周二抖音直播",
+      "source_session": "姜胡说_2026-10-13_19-02-24",
+      "source_type": "douyin_recording_asr",
+      "scope": "full_available_transcript",
+      "coverage_notice": "保留该场既有原始转写全文，已有校对稿单独保存；录制范围以来源场次开始时间和录音长度为准，开录前或未录到的内容未补写。",
+      "proofreading": "已有校对稿另存；历史自动转写未逐字全程听校。",
+      "completeness_check": {
+        "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+        "source_evidence": [
+          {
+            "source_file": "姜胡说_2026-10-13_19-02-24.txt",
+            "source_sha256": "869d6c8bf82626184a9ddb2e5d55cd1ab0af85e143211c06e3140d31c695503b",
+            "recorded_session": "姜胡说_2026-10-13_19-02-24",
+            "audio_duration_seconds": 7630.9,
+            "subtitle_last_seconds": 7627.1
+          }
+        ]
+      },
+      "files": {
+        "original.txt": {
+          "sha256": "869d6c8bf82626184a9ddb2e5d55cd1ab0af85e143211c06e3140d31c695503b",
+          "bytes": 90072,
+          "characters": 32970,
+          "path": "huzi-transcripts/sessions/2026-10-13-douyin-fc9b371df01f/bee5e90a0f8a6ed152298ff0eaded993c0530859bbdb3b6b7d91b109defb3259/original.txt"
+        },
+        "corrected.txt": {
+          "sha256": "e307d0dbfdf9958dd3fb1a531ed93327469bdafdf0f9fcd75df46f68e2097be9",
+          "bytes": 100387,
+          "characters": 36005,
+          "path": "huzi-transcripts/sessions/2026-10-13-douyin-fc9b371df01f/bee5e90a0f8a6ed152298ff0eaded993c0530859bbdb3b6b7d91b109defb3259/corrected.txt"
+        }
+      },
+      "version": "bee5e90a0f8a6ed152298ff0eaded993c0530859bbdb3b6b7d91b109defb3259",
+      "preferred_file": "corrected.txt",
+      "metadata_path": "huzi-transcripts/sessions/2026-10-13-douyin-fc9b371df01f/bee5e90a0f8a6ed152298ff0eaded993c0530859bbdb3b6b7d91b109defb3259/metadata.json",
+      "versions": [
+        "bee5e90a0f8a6ed152298ff0eaded993c0530859bbdb3b6b7d91b109defb3259"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "session_id": "2026-10-20-douyin-a49f838c0ffc",
+      "date": "2026-10-20",
+      "timezone": "Asia/Shanghai",
+      "kind": "douyin",
+      "title": "胡子哥周二抖音直播",
+      "source_session": "姜胡说_2026-10-20_19-02-31",
+      "source_type": "douyin_recording_asr",
+      "scope": "full_available_transcript",
+      "coverage_notice": "保留该场既有原始转写全文，已有校对稿单独保存；录制范围以来源场次开始时间和录音长度为准，开录前或未录到的内容未补写。",
+      "proofreading": "已有校对稿另存；历史自动转写未逐字全程听校。",
+      "completeness_check": {
+        "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+        "source_evidence": [
+          {
+            "source_file": "姜胡说_2026-10-20_19-02-31.txt",
+            "source_sha256": "011cc84b60ba68e2f410b52a8019f9df397f84674a4177f09c00a349f4c9a46e",
+            "recorded_session": "姜胡说_2026-10-20_19-02-31",
+            "audio_duration_seconds": 8244.5,
+            "subtitle_last_seconds": 8237.9
+          }
+        ]
+      },
+      "files": {
+        "original.txt": {
+          "sha256": "011cc84b60ba68e2f410b52a8019f9df397f84674a4177f09c00a349f4c9a46e",
+          "bytes": 92788,
+          "characters": 33712,
+          "path": "huzi-transcripts/sessions/2026-10-20-douyin-a49f838c0ffc/5f7cee378d959b0fb2bf5cc582ddb15266c9c6ac2fcea16f00e5cf252bd4a9e2/original.txt"
+        },
+        "corrected.txt": {
+          "sha256": "5af113003ecb11acdff21c8d43bc74040b51a413550650343b843fcf8c54ed12",
+          "bytes": 102638,
+          "characters": 36719,
+          "path": "huzi-transcripts/sessions/2026-10-20-douyin-a49f838c0ffc/5f7cee378d959b0fb2bf5cc582ddb15266c9c6ac2fcea16f00e5cf252bd4a9e2/corrected.txt"
+        }
+      },
+      "version": "5f7cee378d959b0fb2bf5cc582ddb15266c9c6ac2fcea16f00e5cf252bd4a9e2",
+      "preferred_file": "corrected.txt",
+      "metadata_path": "huzi-transcripts/sessions/2026-10-20-douyin-a49f838c0ffc/5f7cee378d959b0fb2bf5cc582ddb15266c9c6ac2fcea16f00e5cf252bd4a9e2/metadata.json",
+      "versions": [
+        "5f7cee378d959b0fb2bf5cc582ddb15266c9c6ac2fcea16f00e5cf252bd4a9e2"
       ]
     },
     {

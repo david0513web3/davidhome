@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-10-06-douyin-4e2b10101108",
+  "date": "2026-10-06",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-10-06_douyin_history",
+  "source_type": "recording_and_getnote_aligned",
+  "scope": "full_available_transcript",
+  "coverage_notice": "开场录屏字幕与连续Get转写按同一句“我用ipad聊吧”对齐接续，保留原文字与各自时码。Get原文到明确告别，剔除01:57:03起的其他视频；9份旧录屏分段和重复校对副本未重复上传。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "source_file": "姜胡说_2026-10-06_19-05-30.srt",
+        "sha256": "8a186a010d091a6d2c4c969dbf6b02ae5310bae354bbc7be008155a579da9d50",
+        "selected_end_exclusive": "00:15:30.230"
+      },
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1923386016643831048",
+        "title": "姜胡说周二抖音直播：普通人的成长路径：普通人如何抓住变化中的机会",
+        "recorded_at": "2026-10-06 19:20:56",
+        "duration_seconds": 7032.096,
+        "source_sha256": "9e48fdab552e346d2d9ac6ab288ad42e37853c3b6721c0f316235ae46fda5a59",
+        "selected_sha256": "7e74cbf1dcd2039356b6f8be3b36b9609d722917f8bf8c1a542e89f465a6716b",
+        "selected_characters": 37808,
+        "range": "start to 01:57:03 (exclusive); following unrelated content excluded"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "34054f05bd5ef6280ac91bb422ec0a01a6f4b7eaa22acd980dcc52ec49deaf1b",
+      "bytes": 131341,
+      "characters": 55966,
+      "path": "huzi-transcripts/sessions/2026-10-06-douyin-4e2b10101108/2d18bf71c44e57809216e60fe8befb9b4243aa757eeb0e36cc2e268a71424d94/original.txt"
+    }
+  },
+  "version": "2d18bf71c44e57809216e60fe8befb9b4243aa757eeb0e36cc2e268a71424d94",
+  "preferred_file": "original.txt"
+}

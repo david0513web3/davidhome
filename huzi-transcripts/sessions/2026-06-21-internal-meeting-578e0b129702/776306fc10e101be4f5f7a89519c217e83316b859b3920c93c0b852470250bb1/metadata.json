@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-06-21-internal-meeting-578e0b129702",
+  "date": "2026-06-21",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-06-21_internal-meeting_history",
+  "source_type": "getnote_consecutive_recordings",
+  "scope": "full_available_transcript",
+  "coverage_notice": "同场2份原始录音按时间顺序合为一份可用全文，各段原文保持不变、时码独立。录音元数据推算的段间空隙（秒）：[10.5]；这些采集空隙和首段开录前内容未补写，不声称无间断覆盖。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1913458624941050000",
+        "title": "连麦咨询干货：业务增长、AI应用与个人创业方向答疑",
+        "recorded_at": "2026-06-21 19:26:29",
+        "duration_seconds": 5926.5,
+        "source_sha256": "70d8e718e386b6661f81d32a151239feb6ab76cb7b195d2c6e3c53887307b6b8",
+        "selected_sha256": "70d8e718e386b6661f81d32a151239feb6ab76cb7b195d2c6e3c53887307b6b8",
+        "selected_characters": 44367,
+        "range": "entire available audio.original"
+      },
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1913460784237430928",
+        "title": "素人自媒体创业者石头向胡子哥的成长回馈与产品思路交流",
+        "recorded_at": "2026-06-21 21:05:26",
+        "duration_seconds": 2081.556,
+        "source_sha256": "94c911ac58991c030b7d9ac5fd46a3e49ad2b726ad970fc5fe5e4ab0896580dc",
+        "selected_sha256": "94c911ac58991c030b7d9ac5fd46a3e49ad2b726ad970fc5fe5e4ab0896580dc",
+        "selected_characters": 16026,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "9979259b472d280fb2ac3e56c1806fdc45faf952a81d2805d7dbf132c9c967a3",
+      "bytes": 150997,
+      "characters": 60483,
+      "path": "huzi-transcripts/sessions/2026-06-21-internal-meeting-578e0b129702/776306fc10e101be4f5f7a89519c217e83316b859b3920c93c0b852470250bb1/original.txt"
+    }
+  },
+  "version": "776306fc10e101be4f5f7a89519c217e83316b859b3920c93c0b852470250bb1",
+  "preferred_file": "original.txt"
+}

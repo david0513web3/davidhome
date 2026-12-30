@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-04-28-douyin-e955333e0927",
+  "date": "2026-04-28",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-04-28_douyin_history",
+  "source_type": "getnote_consecutive_recordings",
+  "scope": "full_available_transcript",
+  "coverage_notice": "同场2份原始录音按时间顺序合为一份可用全文，各段原文保持不变、时码独立。录音元数据推算的段间空隙（秒）：[8.6]；这些采集空隙和首段开录前内容未补写，不声称无间断覆盖。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1908446991887196752",
+        "title": "AI驱动的个人知识系统与工作流搭建分享",
+        "recorded_at": "2026-04-28 19:14:09",
+        "duration_seconds": 4882.392,
+        "source_sha256": "b34e73779da1df1312857d8a35e4e5129df34be75e64391fc86899dcb0786f09",
+        "selected_sha256": "b34e73779da1df1312857d8a35e4e5129df34be75e64391fc86899dcb0786f09",
+        "selected_characters": 25413,
+        "range": "entire available audio.original"
+      },
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1908448948243980112",
+        "title": "AI时代普通人抓住红利的方法：行动起来动手实践",
+        "recorded_at": "2026-04-28 20:35:40",
+        "duration_seconds": 1834.416,
+        "source_sha256": "567235e216349437eb9e954ef1afb1b8d6108dd9c07cf93e605d93b38ebb3920",
+        "selected_sha256": "567235e216349437eb9e954ef1afb1b8d6108dd9c07cf93e605d93b38ebb3920",
+        "selected_characters": 8811,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "9538777c8fb63a5ac9d85d3175253071e6011c49ea75381b20ba20943740ad0c",
+      "bytes": 95610,
+      "characters": 34314,
+      "path": "huzi-transcripts/sessions/2026-04-28-douyin-e955333e0927/f9454541f8ee30b934c2303db22eacd77dac23470c8ea11fb9cee7af995bd760/original.txt"
+    }
+  },
+  "version": "f9454541f8ee30b934c2303db22eacd77dac23470c8ea11fb9cee7af995bd760",
+  "preferred_file": "original.txt"
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-09-08-douyin-2bff9abf9365",
+  "date": "2026-09-08",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-09-08_douyin_history",
+  "source_type": "local_asr_srt",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保存现有高精度字幕原文（SRT内容，末时码01:22:50.040），包含字幕序号和时间码；不是整理摘要。原始音频覆盖边界未在本次重新听校。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "source_file": "2026.09.08-胡子哥周二直播：自媒体方法论重构（高精度字幕原文）.srt",
+        "sha256": "1c3960ec42bdb947715b51eb66af886953341e780a3b14db54345fb793e96765",
+        "format": "srt"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "1c3960ec42bdb947715b51eb66af886953341e780a3b14db54345fb793e96765",
+      "bytes": 161017,
+      "characters": 119697,
+      "path": "huzi-transcripts/sessions/2026-09-08-douyin-2bff9abf9365/c30b417eec06250877cbb51c311491f613157adaa4bc59b71a2a03be66657954/original.txt"
+    }
+  },
+  "version": "c30b417eec06250877cbb51c311491f613157adaa4bc59b71a2a03be66657954",
+  "preferred_file": "original.txt"
+}
