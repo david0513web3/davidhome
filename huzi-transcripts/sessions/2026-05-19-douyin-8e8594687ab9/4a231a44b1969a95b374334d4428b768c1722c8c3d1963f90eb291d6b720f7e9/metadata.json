@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-05-19-douyin-8e8594687ab9",
+  "date": "2026-05-19",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-05-19_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-05-19 19:02:49；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1910397132524367800",
+        "title": "《价值心法》第一章拆解：学习的本质是变异，你自己就可以是一家公司",
+        "recorded_at": "2026-05-19 19:02:49",
+        "duration_seconds": 7357.356,
+        "source_sha256": "abc9cc584fc846799796b4d971ab2c4ed39fca10d9819dcabe9a82911f1c3c90",
+        "selected_sha256": "abc9cc584fc846799796b4d971ab2c4ed39fca10d9819dcabe9a82911f1c3c90",
+        "selected_characters": 36594,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "abc9cc584fc846799796b4d971ab2c4ed39fca10d9819dcabe9a82911f1c3c90",
+      "bytes": 98148,
+      "characters": 36594,
+      "path": "huzi-transcripts/sessions/2026-05-19-douyin-8e8594687ab9/4a231a44b1969a95b374334d4428b768c1722c8c3d1963f90eb291d6b720f7e9/original.txt"
+    }
+  },
+  "version": "4a231a44b1969a95b374334d4428b768c1722c8c3d1963f90eb291d6b720f7e9",
+  "preferred_file": "original.txt"
+}

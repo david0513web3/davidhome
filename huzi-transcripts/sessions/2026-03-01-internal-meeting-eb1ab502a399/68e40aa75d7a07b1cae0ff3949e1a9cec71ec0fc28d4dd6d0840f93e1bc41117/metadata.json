@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-03-01-internal-meeting-eb1ab502a399",
+  "date": "2026-03-01",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-03-01_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-03-01 19:31:10；开录前内容未据此补写。已根据明确告别及后续内容切换，在原录音 01:29:58 前截取，未混入随后其他视频；保留原始文字和时间码。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1903075888321867408",
+        "title": "江湖说连麦问答：创业、产品、副业与AI行业趋势交流",
+        "recorded_at": "2026-03-01 19:31:10",
+        "duration_seconds": 10800.072,
+        "source_sha256": "530b09e3dfad2c2b9d087765bcc830ba340e289315dfac229a896d613cdef356",
+        "selected_sha256": "4f6f16274427df379003cb9d735ae23545436c8dc3c3b6d492db9d532a5f9280",
+        "selected_characters": 30519,
+        "range": "start to 01:29:58 (exclusive); following unrelated content excluded"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "4f6f16274427df379003cb9d735ae23545436c8dc3c3b6d492db9d532a5f9280",
+      "bytes": 84444,
+      "characters": 30519,
+      "path": "huzi-transcripts/sessions/2026-03-01-internal-meeting-eb1ab502a399/68e40aa75d7a07b1cae0ff3949e1a9cec71ec0fc28d4dd6d0840f93e1bc41117/original.txt"
+    }
+  },
+  "version": "68e40aa75d7a07b1cae0ff3949e1a9cec71ec0fc28d4dd6d0840f93e1bc41117",
+  "preferred_file": "original.txt"
+}

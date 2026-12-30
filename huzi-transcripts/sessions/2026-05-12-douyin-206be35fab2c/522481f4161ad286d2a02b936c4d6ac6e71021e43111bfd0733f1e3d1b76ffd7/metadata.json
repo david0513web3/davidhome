@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-05-12-douyin-206be35fab2c",
+  "date": "2026-05-12",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-05-12_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-05-12 19:21:35；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1909747772123918040",
+        "title": "姜胡说AI辅助个人知识系统与每日工作方法分享",
+        "recorded_at": "2026-05-12 19:21:35",
+        "duration_seconds": 6272.712,
+        "source_sha256": "b4b1d18d1e993d5bca78c72de4f470ff920af555436278b4884cc42970a7ff1f",
+        "selected_sha256": "b4b1d18d1e993d5bca78c72de4f470ff920af555436278b4884cc42970a7ff1f",
+        "selected_characters": 31549,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "b4b1d18d1e993d5bca78c72de4f470ff920af555436278b4884cc42970a7ff1f",
+      "bytes": 86437,
+      "characters": 31549,
+      "path": "huzi-transcripts/sessions/2026-05-12-douyin-206be35fab2c/522481f4161ad286d2a02b936c4d6ac6e71021e43111bfd0733f1e3d1b76ffd7/original.txt"
+    }
+  },
+  "version": "522481f4161ad286d2a02b936c4d6ac6e71021e43111bfd0733f1e3d1b76ffd7",
+  "preferred_file": "original.txt"
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-05-26-douyin-dd271f3b55a2",
+  "date": "2026-05-26",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-05-26_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-05-26 19:05:51；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1911046356559251232",
+        "title": "《价值心法》分享：提取自己与他人的成功方法",
+        "recorded_at": "2026-05-26 19:05:51",
+        "duration_seconds": 7017.66,
+        "source_sha256": "31bedfe581e954bbad2c7f4e06fc121a0b69195d148f6b969e5121821a8e95ea",
+        "selected_sha256": "31bedfe581e954bbad2c7f4e06fc121a0b69195d148f6b969e5121821a8e95ea",
+        "selected_characters": 33167,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "31bedfe581e954bbad2c7f4e06fc121a0b69195d148f6b969e5121821a8e95ea",
+      "bytes": 93657,
+      "characters": 33167,
+      "path": "huzi-transcripts/sessions/2026-05-26-douyin-dd271f3b55a2/bf0419595e513e62c1cb61c79d81828b79cdcf790657b8e45d2e2dad29a73037/original.txt"
+    }
+  },
+  "version": "bf0419595e513e62c1cb61c79d81828b79cdcf790657b8e45d2e2dad29a73037",
+  "preferred_file": "original.txt"
+}

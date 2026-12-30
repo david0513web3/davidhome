@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-03-08-internal-meeting-3606113b5ab7",
+  "date": "2026-03-08",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-03-08_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-03-08 19:20:37；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1903718252220658520",
+        "title": "胡子哥连麦答疑：自媒体创业、产品化与个人成长方向分享",
+        "recorded_at": "2026-03-08 19:20:37",
+        "duration_seconds": 6902.244,
+        "source_sha256": "595b3885af2808924eb7ab5c2ffe5e0372b979aec498d265c68c36702f708c9e",
+        "selected_sha256": "595b3885af2808924eb7ab5c2ffe5e0372b979aec498d265c68c36702f708c9e",
+        "selected_characters": 42734,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "595b3885af2808924eb7ab5c2ffe5e0372b979aec498d265c68c36702f708c9e",
+      "bytes": 115499,
+      "characters": 42734,
+      "path": "huzi-transcripts/sessions/2026-03-08-internal-meeting-3606113b5ab7/43fe76ed459745eff40f84b29695eafd524b9d72fba184329030e21b706c565a/original.txt"
+    }
+  },
+  "version": "43fe76ed459745eff40f84b29695eafd524b9d72fba184329030e21b706c565a",
+  "preferred_file": "original.txt"
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-06-07-internal-meeting-0ae99e5009a0",
+  "date": "2026-06-07",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-06-07_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-06-07 19:10:30；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1912158986091794008",
+        "title": "姜胡说周末连麦问答：AI创业、线下活动、社群运营与个人成长答疑",
+        "recorded_at": "2026-06-07 19:10:30",
+        "duration_seconds": 6162.264,
+        "source_sha256": "004f2e09b52584ff6682090b1585081617e2f8e633c525c80b2c6c804fc02d7a",
+        "selected_sha256": "004f2e09b52584ff6682090b1585081617e2f8e633c525c80b2c6c804fc02d7a",
+        "selected_characters": 40454,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "004f2e09b52584ff6682090b1585081617e2f8e633c525c80b2c6c804fc02d7a",
+      "bytes": 103374,
+      "characters": 40454,
+      "path": "huzi-transcripts/sessions/2026-06-07-internal-meeting-0ae99e5009a0/8d7ff5f3d94a39d2aac5c5831535499e06096563f6992eb0cffa1c1a0f8bf482/original.txt"
+    }
+  },
+  "version": "8d7ff5f3d94a39d2aac5c5831535499e06096563f6992eb0cffa1c1a0f8bf482",
+  "preferred_file": "original.txt"
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-03-03-douyin-2ce196999ae9",
+  "date": "2026-03-03",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-03-03_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-03-03 19:05:27；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1903253475555446312",
+        "title": "直播答疑分享：赚钱逻辑、内容创作与AI时代的思考",
+        "recorded_at": "2026-03-03 19:05:27",
+        "duration_seconds": 6853.5,
+        "source_sha256": "d5769d7eb613c4bd51e828196213cc90bb514ea8f6deabaa07214fc3d84166f9",
+        "selected_sha256": "d5769d7eb613c4bd51e828196213cc90bb514ea8f6deabaa07214fc3d84166f9",
+        "selected_characters": 34234,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "d5769d7eb613c4bd51e828196213cc90bb514ea8f6deabaa07214fc3d84166f9",
+      "bytes": 97271,
+      "characters": 34234,
+      "path": "huzi-transcripts/sessions/2026-03-03-douyin-2ce196999ae9/4ed143000de846be680a533192b1b864c6c7bd87c690d29c6e57e6da85de7642/original.txt"
+    }
+  },
+  "version": "4ed143000de846be680a533192b1b864c6c7bd87c690d29c6e57e6da85de7642",
+  "preferred_file": "original.txt"
+}

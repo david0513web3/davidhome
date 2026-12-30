@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-03-15-internal-meeting-095559ce28fe",
+  "date": "2026-03-15",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-03-15_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-03-15 19:05:12；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1904367776903106208",
+        "title": "周度连麦答疑：多个创业IP账号及商业问题解答",
+        "recorded_at": "2026-03-15 19:05:12",
+        "duration_seconds": 7929.864,
+        "source_sha256": "e0d281e203b0cfe4f9fe6c18aa269082c5552f44ab0e8e7af4b2355d82dcf254",
+        "selected_sha256": "e0d281e203b0cfe4f9fe6c18aa269082c5552f44ab0e8e7af4b2355d82dcf254",
+        "selected_characters": 47244,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "e0d281e203b0cfe4f9fe6c18aa269082c5552f44ab0e8e7af4b2355d82dcf254",
+      "bytes": 128590,
+      "characters": 47244,
+      "path": "huzi-transcripts/sessions/2026-03-15-internal-meeting-095559ce28fe/267e4b83616e73190decbb129668a78952a265508c3ff9a8a3e210a0baf90398/original.txt"
+    }
+  },
+  "version": "267e4b83616e73190decbb129668a78952a265508c3ff9a8a3e210a0baf90398",
+  "preferred_file": "original.txt"
+}
