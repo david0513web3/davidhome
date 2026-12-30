@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-12-29-douyin-078adba6626a",
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥抖音直播",
+  "source_session": "姜胡说_2026-12-29_19-01-41",
+  "source_type": "tuesday",
+  "scope": "full_available_transcript",
+  "coverage_notice": "12月29日全场录屏的可用完整转写；未录到的开场前内容不补写。与当日t04全场资料使用的校对全文一致。",
+  "proofreading": "保守错别字校对，保留完整原文；未逐字全程听校，不确定转写保留。",
+  "files": {
+    "original.txt": {
+      "sha256": "36fce52de92341edd922409bc93bbe725f08fa9774e48fa3d51afca2d407f426",
+      "bytes": 87333,
+      "characters": 32123,
+      "path": "huzi-transcripts/sessions/2026-12-29-douyin-078adba6626a/cc5047e511a7158647c06f077cc0ca0c7abf287c13956ebf993b7041d56854bb/original.txt"
+    },
+    "corrected.txt": {
+      "sha256": "6cd001f8e5d1fb038364c2c65b9ded87b4cd36b8ca3158253207290ae037c16f",
+      "bytes": 87342,
+      "characters": 32126,
+      "path": "huzi-transcripts/sessions/2026-12-29-douyin-078adba6626a/cc5047e511a7158647c06f077cc0ca0c7abf287c13956ebf993b7041d56854bb/corrected.txt"
+    }
+  },
+  "version": "cc5047e511a7158647c06f077cc0ca0c7abf287c13956ebf993b7041d56854bb",
+  "preferred_file": "corrected.txt"
+}
