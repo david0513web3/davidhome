@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-10-04-internal-meeting-a0a35b539d98",
+  "date": "2026-10-04",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-10-04_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "本场为10月4日周日内部会议；Get笔记在10月6日导入，依据原笔记“周日10.4”标题及会议内容归到实际场次日期。完整保留转写，未以导入日冒充直播日。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1923344920249822320",
+        "title": "周日10.4江湖说社群多老伙计连麦分享个人成长与线下活动、社群运营经验交流",
+        "recorded_at": "2026-10-06 10:42:23",
+        "duration_seconds": 8765.712,
+        "source_sha256": "66d4ba6433ed3f673e17e97f76cfb12185098a4f03938050f9eef17e7141fcd6",
+        "selected_sha256": "66d4ba6433ed3f673e17e97f76cfb12185098a4f03938050f9eef17e7141fcd6",
+        "selected_characters": 64556,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "66d4ba6433ed3f673e17e97f76cfb12185098a4f03938050f9eef17e7141fcd6",
+      "bytes": 167050,
+      "characters": 64556,
+      "path": "huzi-transcripts/sessions/2026-10-04-internal-meeting-a0a35b539d98/8692d5fd5b342c3afcd52b2886a878f4e94122b9c40f278b8a9a772c5a653ee0/original.txt"
+    }
+  },
+  "version": "8692d5fd5b342c3afcd52b2886a878f4e94122b9c40f278b8a9a772c5a653ee0",
+  "preferred_file": "original.txt"
+}

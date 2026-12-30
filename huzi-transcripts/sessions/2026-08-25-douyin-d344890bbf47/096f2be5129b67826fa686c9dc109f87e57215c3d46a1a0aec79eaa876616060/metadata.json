@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-08-25-douyin-d344890bbf47",
+  "date": "2026-08-25",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-08-25_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-08-25 19:15:10；开录前内容未据此补写。已根据明确告别及后续内容切换，在原录音 02:02:01 前截取，未混入随后其他视频；保留原始文字和时间码。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1919494094447594120",
+        "title": "姜胡说周二直播：自媒体商业闭环核心逻辑分享",
+        "recorded_at": "2026-08-25 19:15:10",
+        "duration_seconds": 10800.0,
+        "source_sha256": "a6c5c5891f3e4e9c22a276dabb7f038642dffbcf53030d74b24d11e4b58f1266",
+        "selected_sha256": "8afb5fc1b3985af786ca7c4698d321e0c3a7cad9b0195af4b1ed91894377f25c",
+        "selected_characters": 34740,
+        "range": "start to 02:02:01 (exclusive); following unrelated content excluded"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "8afb5fc1b3985af786ca7c4698d321e0c3a7cad9b0195af4b1ed91894377f25c",
+      "bytes": 99018,
+      "characters": 34740,
+      "path": "huzi-transcripts/sessions/2026-08-25-douyin-d344890bbf47/096f2be5129b67826fa686c9dc109f87e57215c3d46a1a0aec79eaa876616060/original.txt"
+    }
+  },
+  "version": "096f2be5129b67826fa686c9dc109f87e57215c3d46a1a0aec79eaa876616060",
+  "preferred_file": "original.txt"
+}

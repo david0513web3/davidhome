@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-09-01-douyin-2aff93872a51",
+  "date": "2026-09-01",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-09-01_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-09-01 19:33:00；开录前内容未据此补写。已根据明确告别及后续内容切换，在原录音 01:40:23 前截取，未混入随后其他视频；保留原始文字和时间码。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1920140043570756688",
+        "title": "胡子哥周二直播：先做成一件小事，再谈定位与变现",
+        "recorded_at": "2026-09-01 19:33:00",
+        "duration_seconds": 7333.02,
+        "source_sha256": "ae3c79c2c11589d4d2611ea45ee0825b75ad79a7fda517e4b7d4460c48ef6106",
+        "selected_sha256": "9375ac768716050cdb2bea35f501e477d3a76cbfa7eaf6b6c02129024d62321c",
+        "selected_characters": 32098,
+        "range": "start to 01:40:23 (exclusive); following unrelated content excluded"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "9375ac768716050cdb2bea35f501e477d3a76cbfa7eaf6b6c02129024d62321c",
+      "bytes": 86919,
+      "characters": 32098,
+      "path": "huzi-transcripts/sessions/2026-09-01-douyin-2aff93872a51/0b1d8afc7dc2d3d0ccfdb7b50cf35bc4a3d722827e4d77364066e5731c5cb4c2/original.txt"
+    }
+  },
+  "version": "0b1d8afc7dc2d3d0ccfdb7b50cf35bc4a3d722827e4d77364066e5731c5cb4c2",
+  "preferred_file": "original.txt"
+}

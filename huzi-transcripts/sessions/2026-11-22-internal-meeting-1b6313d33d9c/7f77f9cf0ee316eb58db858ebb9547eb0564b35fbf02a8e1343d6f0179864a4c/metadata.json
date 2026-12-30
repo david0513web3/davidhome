@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-11-22-internal-meeting-1b6313d33d9c",
+  "date": "2026-11-22",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-11-22_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-11-22 19:26:43；开录前内容未据此补写。已根据明确告别及后续内容切换，在原录音 02:17:16 前截取，未混入随后其他视频；保留原始文字和时间码。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1927747883424175360",
+        "title": "专注主线与第二曲线：从焦虑到变现的决策建议",
+        "recorded_at": "2026-11-22 19:26:43",
+        "duration_seconds": 8262.36,
+        "source_sha256": "69c3ba645623c3a7023820fd580c077b0de0e070881b1b3a3adaa878938dadc8",
+        "selected_sha256": "500b5f580ca68e9d26abb3321d13863bde40b362769ee0f1090ff09de34b5338",
+        "selected_characters": 49766,
+        "range": "start to 02:17:16 (exclusive); following unrelated content excluded"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "500b5f580ca68e9d26abb3321d13863bde40b362769ee0f1090ff09de34b5338",
+      "bytes": 133183,
+      "characters": 49766,
+      "path": "huzi-transcripts/sessions/2026-11-22-internal-meeting-1b6313d33d9c/7f77f9cf0ee316eb58db858ebb9547eb0564b35fbf02a8e1343d6f0179864a4c/original.txt"
+    }
+  },
+  "version": "7f77f9cf0ee316eb58db858ebb9547eb0564b35fbf02a8e1343d6f0179864a4c",
+  "preferred_file": "original.txt"
+}

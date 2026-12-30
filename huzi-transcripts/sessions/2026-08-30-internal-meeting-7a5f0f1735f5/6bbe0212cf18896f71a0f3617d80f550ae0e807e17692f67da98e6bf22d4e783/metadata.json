@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-08-30-internal-meeting-7a5f0f1735f5",
+  "date": "2026-08-30",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-08-30_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-08-30 19:01:41；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1919953759028005648",
+        "title": "胡子哥周日内部会议：自媒体商业闭环分享：从系统搭建到定位选题生产变现全链路",
+        "recorded_at": "2026-08-30 19:01:41",
+        "duration_seconds": 8515.224,
+        "source_sha256": "84e181f299cd9521c9dd3aa39efaa8871fd2f0b758e6b92df223da38b893e617",
+        "selected_sha256": "84e181f299cd9521c9dd3aa39efaa8871fd2f0b758e6b92df223da38b893e617",
+        "selected_characters": 47807,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "84e181f299cd9521c9dd3aa39efaa8871fd2f0b758e6b92df223da38b893e617",
+      "bytes": 127018,
+      "characters": 47807,
+      "path": "huzi-transcripts/sessions/2026-08-30-internal-meeting-7a5f0f1735f5/6bbe0212cf18896f71a0f3617d80f550ae0e807e17692f67da98e6bf22d4e783/original.txt"
+    }
+  },
+  "version": "6bbe0212cf18896f71a0f3617d80f550ae0e807e17692f67da98e6bf22d4e783",
+  "preferred_file": "original.txt"
+}

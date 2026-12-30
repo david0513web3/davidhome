@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-02-03-douyin-c476ab7a625e",
+  "date": "2026-02-03",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-02-03_douyin_history",
+  "source_type": "getnote_consecutive_recordings",
+  "scope": "full_available_transcript",
+  "coverage_notice": "同场2份原始录音按时间顺序合为一份可用全文，各段原文保持不变、时码独立。录音元数据推算的段间空隙（秒）：[10.1]；这些采集空隙和首段开录前内容未补写，不声称无间断覆盖。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1900652503490530776",
+        "title": "关于自学能力、持续行动与内容创作的思考",
+        "recorded_at": "2026-02-03 19:17:32",
+        "duration_seconds": 3102.876,
+        "source_sha256": "41e30d584d848dec94b71a6ee890c6428598984641f78bc16b42362a0efb4165",
+        "selected_sha256": "41e30d584d848dec94b71a6ee890c6428598984641f78bc16b42362a0efb4165",
+        "selected_characters": 14971,
+        "range": "entire available audio.original"
+      },
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1900656372182323304",
+        "title": "利用AI和多元思维模型进行知识处理与创新的方法",
+        "recorded_at": "2026-02-03 20:09:25",
+        "duration_seconds": 3556.98,
+        "source_sha256": "1b22a2bb079ae83b32405c22c98e9ef9f25f96272303f18251534e9e1d81807f",
+        "selected_sha256": "1b22a2bb079ae83b32405c22c98e9ef9f25f96272303f18251534e9e1d81807f",
+        "selected_characters": 16465,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "eaf9e2883d9ead8d05218b7fdcd93a03444ef976d011d494187c91f92dfef4df",
+      "bytes": 88834,
+      "characters": 31526,
+      "path": "huzi-transcripts/sessions/2026-02-03-douyin-c476ab7a625e/47efc01041cfe90461d7a646ff2b6e05e25d0967f469c395131a55ae4cd03146/original.txt"
+    }
+  },
+  "version": "47efc01041cfe90461d7a646ff2b6e05e25d0967f469c395131a55ae4cd03146",
+  "preferred_file": "original.txt"
+}

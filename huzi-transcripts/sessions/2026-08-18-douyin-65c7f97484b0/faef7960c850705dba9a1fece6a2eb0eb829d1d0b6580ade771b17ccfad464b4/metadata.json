@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-08-18-douyin-65c7f97484b0",
+  "date": "2026-08-18",
+  "timezone": "Asia/Shanghai",
+  "kind": "douyin",
+  "title": "胡子哥周二抖音直播",
+  "source_session": "胡子哥_2026-08-18_douyin_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-08-18 19:03:47；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1918840016026108888",
+        "title": "直播分享：积累、决策日志与普通人的成长路径",
+        "recorded_at": "2026-08-18 19:03:47",
+        "duration_seconds": 7821.648,
+        "source_sha256": "7164f8cde7d7928cdbf5214945fa65a8cf56ecd3dac78558601a60ab82f98ede",
+        "selected_sha256": "7164f8cde7d7928cdbf5214945fa65a8cf56ecd3dac78558601a60ab82f98ede",
+        "selected_characters": 38193,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "7164f8cde7d7928cdbf5214945fa65a8cf56ecd3dac78558601a60ab82f98ede",
+      "bytes": 107623,
+      "characters": 38193,
+      "path": "huzi-transcripts/sessions/2026-08-18-douyin-65c7f97484b0/faef7960c850705dba9a1fece6a2eb0eb829d1d0b6580ade771b17ccfad464b4/original.txt"
+    }
+  },
+  "version": "faef7960c850705dba9a1fece6a2eb0eb829d1d0b6580ade771b17ccfad464b4",
+  "preferred_file": "original.txt"
+}

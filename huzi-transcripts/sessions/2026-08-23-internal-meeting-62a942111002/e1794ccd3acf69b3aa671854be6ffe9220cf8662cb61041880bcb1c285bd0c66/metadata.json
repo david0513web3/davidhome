@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "session_id": "2026-08-23-internal-meeting-62a942111002",
+  "date": "2026-08-23",
+  "timezone": "Asia/Shanghai",
+  "kind": "internal-meeting",
+  "title": "胡子哥周日内部会议",
+  "source_session": "胡子哥_2026-08-23_internal-meeting_history",
+  "source_type": "getnote_original",
+  "scope": "full_available_transcript",
+  "coverage_notice": "完整保留此录音中胡子哥本场的可用转写，录音时间为2026-08-23 19:03:20；开录前内容未据此补写。",
+  "proofreading": "原始转写；未逐字全程听校，不以摘要代替全文。",
+  "completeness_check": {
+    "criterion": "完整保留确认属于该场的可用原始转写；记录起止与采集中断另见说明，未声称缺录内容已恢复。",
+    "source_evidence": [
+      {
+        "type": "getnote_audio_original",
+        "note_id": "1919304276221137896",
+        "title": "姜胡说周日连麦答疑直播记录0823",
+        "recorded_at": "2026-08-23 19:03:20",
+        "duration_seconds": 8324.208,
+        "source_sha256": "d24aaeba066be234cf690c90328ca51efd4519f3178cdc54e3bb1e456d2b5f3e",
+        "selected_sha256": "d24aaeba066be234cf690c90328ca51efd4519f3178cdc54e3bb1e456d2b5f3e",
+        "selected_characters": 49274,
+        "range": "entire available audio.original"
+      }
+    ]
+  },
+  "files": {
+    "original.txt": {
+      "sha256": "d24aaeba066be234cf690c90328ca51efd4519f3178cdc54e3bb1e456d2b5f3e",
+      "bytes": 133464,
+      "characters": 49274,
+      "path": "huzi-transcripts/sessions/2026-08-23-internal-meeting-62a942111002/e1794ccd3acf69b3aa671854be6ffe9220cf8662cb61041880bcb1c285bd0c66/original.txt"
+    }
+  },
+  "version": "e1794ccd3acf69b3aa671854be6ffe9220cf8662cb61041880bcb1c285bd0c66",
+  "preferred_file": "original.txt"
+}
